@@ -1,6 +1,13 @@
-:<span {{t|1=title="Source:&nbsp;{{{3}}}"|1{{{3|}}}=}}>"''{{{1}}}''"</span>
-:&mdash;{{{2}}}
-<noinclude>
-To use this, type in <nowiki>{{Quote|[quote]|[who said it]}}</nowiki>
-[[Category:Templates|{{PAGENAME}}]]
-</noinclude>
+<div class="quote">
+:<span {{t|1=title="Source:&nbsp;{{{3}}}"}}>"''{{{1}}}''"</span>
+:&mdash;{{{2}}}{{#if:{{{3|}}}|<sup class="noprint">[[{{{3|}}}|[src]]]</sup>}}
+:</div><noinclude>
+==Usage Instruction==
+<code><nowiki>{{Quote|dialogue|attribution|source}}</nowiki></code>
+
+==Example==
+===Code===
+<code><nowiki>{{quote|W-Where are you taking me?|[[w:c:paradisekiss:Yukari Hayasaka|Yukari Hayasaka]]|w:c:paradisekiss:Stage 8|Stage 8}}</nowiki></code>
+===Result===
+{{quote|W-Where are you taking me?|[[w:c:paradisekiss:Yukari Hayasaka|Yukari Hayasaka]]|w:c:paradisekiss:Stage 8|Stage 8}}
+[[Category:Templates]][[Category:General wiki templates]]</noinclude>
